@@ -5902,6 +5902,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Keep-alive: IO5 -> KEY"
+		(exclude_from_sim no)
+		(at 193.04 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a46257b-2689-40cc-88ad-0fe9a0964d81")
+	)
 	(text "Battery management\n"
 		(exclude_from_sim no)
 		(at 72.136 19.812 0)
@@ -5921,6 +5932,17 @@
 			)
 		)
 		(uuid "278d54db-6dd6-4b97-9bc5-49dda4946766")
+	)
+	(text "BAT sense: BAT/2 -> IO4"
+		(exclude_from_sim no)
+		(at 20.32 254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fdec38d-6077-4052-b45c-d67c1bbecea2")
 	)
 	(text "Vibration motors\n"
 		(exclude_from_sim no)
@@ -6011,6 +6033,12 @@
 		(uuid "01a416e2-39e2-4853-a6e6-5764a4ebe326")
 	)
 	(junction
+		(at 30.48 266.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01e39d70-804d-44b7-b48b-dd5e082ac0ed")
+	)
+	(junction
 		(at 370.84 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6075,6 +6103,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ee859c3-f277-4229-aeb6-0bdb6063f2e9")
+	)
+	(junction
+		(at 38.1 266.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23d5cd66-0876-4c89-96c9-c8e7bede0f38")
 	)
 	(junction
 		(at 78.74 234.95)
@@ -6263,6 +6297,12 @@
 		(uuid "8bd01788-cc1d-4991-a0e8-88f718b0f0f2")
 	)
 	(junction
+		(at 204.47 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c1feb17-e220-4cee-b9a2-3e9662744adb")
+	)
+	(junction
 		(at 64.77 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6391,6 +6431,10 @@
 		(uuid "34287714-7f25-4d26-aa09-f5b533ad190d")
 	)
 	(no_connect
+		(at 116.84 262.89)
+		(uuid "3482e6fc-57ae-4845-a1a5-5cff571c3ece")
+	)
+	(no_connect
 		(at 116.84 234.95)
 		(uuid "3505bcf6-c359-40a1-85b1-25aa26628f69")
 	)
@@ -6407,8 +6451,16 @@
 		(uuid "6803a86a-0e78-467f-8ed8-2c2202761145")
 	)
 	(no_connect
+		(at 80.01 255.27)
+		(uuid "694db708-e42b-4e05-b109-547a8bbe04a2")
+	)
+	(no_connect
 		(at 116.84 237.49)
 		(uuid "7323e8e6-ff35-4ccc-9b36-7272bd724b5c")
+	)
+	(no_connect
+		(at 80.01 250.19)
+		(uuid "75cada1f-eeb3-4951-be3e-840ae3dfccbb")
 	)
 	(no_connect
 		(at 116.84 232.41)
@@ -7458,6 +7510,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 86.36) (xy 204.47 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "625b3a4c-c5b8-454a-8bf3-3d7402fc20e0")
+	)
+	(wire
+		(pts
 			(xy 273.05 140.97) (xy 273.05 143.51)
 		)
 		(stroke
@@ -7525,6 +7587,16 @@
 			(type default)
 		)
 		(uuid "667e0788-6ee4-43df-a49b-a36e9043e444")
+	)
+	(wire
+		(pts
+			(xy 204.47 86.36) (xy 208.28 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66d4e3d1-d3b7-4bf3-9042-07f43e9bb184")
 	)
 	(wire
 		(pts
@@ -7785,6 +7857,16 @@
 			(type default)
 		)
 		(uuid "825c821f-8da7-4e43-8a71-cd82f6538512")
+	)
+	(wire
+		(pts
+			(xy 38.1 266.7) (xy 45.72 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82f41ec4-f2c0-45c7-a452-ccf95799f9c8")
 	)
 	(wire
 		(pts
@@ -8388,6 +8470,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 266.7) (xy 38.1 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d12b95-33fa-435b-9957-8d275b4dd418")
+	)
+	(wire
+		(pts
 			(xy 370.84 172.72) (xy 355.6 172.72)
 		)
 		(stroke
@@ -8856,7 +8948,17 @@
 		)
 		(uuid "ffed10fa-c774-4db9-86ed-b0cef2fd2720")
 	)
-	(label "SCK1"
+	(label "BAT_SENSE"
+		(at 45.72 266.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "05c2a30a-f40a-4675-ae8f-b76a1e12dd6b")
+	)
+	(label "SCK"
 		(at 273.05 73.66 0)
 		(effects
 			(font
@@ -8865,6 +8967,16 @@
 			(justify left bottom)
 		)
 		(uuid "11a40782-1c88-4aae-940f-e97466522296")
+	)
+	(label "KEY_BTN"
+		(at 119.38 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a9575e8-b852-43d6-a9c5-e4cd29b689d7")
 	)
 	(label "GPIO_M2_PWM"
 		(at 71.12 257.81 0)
@@ -8875,16 +8987,6 @@
 			(justify left bottom)
 		)
 		(uuid "1b1067e0-de04-4819-88c7-44bff24bfe90")
-	)
-	(label "SD2"
-		(at 80.01 255.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1ced126e-79f7-4d77-873d-83f617a5b10c")
 	)
 	(label "SCL"
 		(at 63.5 247.65 0)
@@ -8926,7 +9028,7 @@
 		)
 		(uuid "2bd91294-bb7f-468c-8177-4f52791ef29f")
 	)
-	(label "SCK1"
+	(label "SCK"
 		(at 116.84 224.79 0)
 		(effects
 			(font
@@ -8966,6 +9068,16 @@
 		)
 		(uuid "4435be19-e468-42fc-8e36-f4606eb8af15")
 	)
+	(label "WS"
+		(at 116.84 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "456ec368-07e6-4a6d-9000-acc1324cb2c4")
+	)
 	(label "GPIO_M1_PWM"
 		(at 233.68 156.21 0)
 		(effects
@@ -8976,7 +9088,7 @@
 		)
 		(uuid "4965a783-dba2-456a-8c55-b760ff7ec094")
 	)
-	(label "WS1"
+	(label "WS"
 		(at 274.32 71.12 0)
 		(effects
 			(font
@@ -8996,7 +9108,7 @@
 		)
 		(uuid "519866e0-9679-43ac-a375-78aea50b40b5")
 	)
-	(label "WS2"
+	(label "WS"
 		(at 341.63 68.58 0)
 		(effects
 			(font
@@ -9036,7 +9148,7 @@
 		)
 		(uuid "61187e87-eb54-4df4-8f32-e3d070a4242b")
 	)
-	(label "SD1"
+	(label "SD"
 		(at 83.82 242.57 0)
 		(effects
 			(font
@@ -9076,7 +9188,17 @@
 		)
 		(uuid "9167f399-cbff-45d2-95b7-568e019e91ce")
 	)
-	(label "SD1"
+	(label "KEY_BTN"
+		(at 215.9 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "973b4fe0-981c-4d3e-8f91-77f67d7b7614")
+	)
+	(label "SD"
 		(at 256.54 76.2 0)
 		(effects
 			(font
@@ -9086,17 +9208,7 @@
 		)
 		(uuid "a5481739-1a08-4e8e-a433-b9350e836b42")
 	)
-	(label "SCK2"
-		(at 116.84 262.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ac0aef4b-ec49-4cca-ac5e-243cf8893a54")
-	)
-	(label "SCK2"
+	(label "SCK"
 		(at 342.9 71.12 0)
 		(effects
 			(font
@@ -9115,6 +9227,16 @@
 			(justify left bottom)
 		)
 		(uuid "b3b1d8b6-08ef-4a5f-bca6-7f378f34df00")
+	)
+	(label "KEEPALIVE"
+		(at 194.31 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b71e0f36-9ec8-4c1c-9e7c-705a575f2acc")
 	)
 	(label "MOTOR_1_OUT"
 		(at 273.05 148.59 0)
@@ -9135,16 +9257,6 @@
 			(justify left bottom)
 		)
 		(uuid "bc619258-7b0f-4566-acb3-c07c503ea9d6")
-	)
-	(label "WS2"
-		(at 80.01 250.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c128bf16-a641-48fc-9f6b-d227480c509e")
 	)
 	(label "MOTOR_2_OUT"
 		(at 370.84 153.67 0)
@@ -9176,7 +9288,17 @@
 		)
 		(uuid "d23f4a38-8332-42ad-ad1a-d03abbe1691d")
 	)
-	(label "SD2"
+	(label "BAT_SENSE"
+		(at 86.36 232.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dbb2a843-0157-425e-aa6b-1b52ed04f9fd")
+	)
+	(label "SD"
 		(at 332.74 73.66 0)
 		(effects
 			(font
@@ -9195,6 +9317,16 @@
 			(justify left bottom)
 		)
 		(uuid "e1700041-429f-4a45-9373-0e32724226f9")
+	)
+	(label "KEEPALIVE"
+		(at 86.36 234.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e26a84d4-2ee1-4abb-8f27-193007903943")
 	)
 	(label "MOTOR_3_OUT"
 		(at 278.13 215.9 0)
@@ -9235,16 +9367,6 @@
 			(justify left bottom)
 		)
 		(uuid "f4c08237-1111-4a58-a7fc-7a781f236fbb")
-	)
-	(label "WS1"
-		(at 116.84 222.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f83ff6e0-c209-4983-86e2-da5bca936418")
 	)
 	(label "Boot"
 		(at 81.28 167.64 0)
@@ -9591,6 +9713,84 @@
 			(project "HaptiCare design"
 				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 30.48 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11032dc1-0492-4fa0-a5be-3ce16487ce68")
+		(property "Reference" "#PWR060"
+			(at 30.48 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT"
+			(at 30.48 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 30.48 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d933e17-5f13-4abf-8c44-b114ce56f7e1")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -10101,6 +10301,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 30.48 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "20647b31-316c-47e4-9563-eae2d3fc4d47")
+		(property "Reference" "#PWR061"
+			(at 30.48 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 30.48 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 30.48 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb873575-f9c4-4355-bfe4-2c2aa6271159")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 270.51 212.09 270)
 		(unit 1)
@@ -10521,6 +10799,84 @@
 			(project "HaptiCare design"
 				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24d2aa5b-12d2-49bb-aaf8-2ff051daa042")
+		(property "Reference" "#PWR058"
+			(at 204.47 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 204.47 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdc3107d-967b-477a-b243-c266bff2498b")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -12390,6 +12746,99 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 38.1 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49c55f92-ef92-497a-b0b6-6d281230b4d8")
+		(property "Reference" "C21"
+			(at 41.91 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 41.91 271.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 39.0652 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 38.1 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 38.1 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e4450a79-1782-470a-9af2-8f1ee60ef2c2")
+		)
+		(pin "1"
+			(uuid "18a3cef6-9aca-44de-a4b3-f5e154d72349")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 370.84 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -12843,6 +13292,97 @@
 			(project "HaptiCare design"
 				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
 					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 198.12 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4dfb83da-e8e9-4bfc-a5e1-52e396b03730")
+		(property "Reference" "R22"
+			(at 198.12 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 198.12 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 198.374 85.344 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 198.12 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 198.12 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c1ced52-bd5c-4f77-a71c-cefde61761cc")
+		)
+		(pin "2"
+			(uuid "4f757d9a-d748-4f09-ab11-2c30b84a7181")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -13357,6 +13897,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 38.1 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58b289e9-955d-4f89-8bc1-7e61e7bccf1a")
+		(property "Reference" "#PWR062"
+			(at 38.1 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec1e6bea-c5e4-4cf6-9c5b-8aa5a0e1064a")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 177.8 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -13790,6 +14408,105 @@
 			(project "HaptiCare design"
 				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 213.36 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "677eceea-cda8-4f41-8b8d-b9cc0cd89d40")
+		(property "Reference" "Q5"
+			(at 219.71 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 219.71 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 218.44 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+			(at 218.44 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(at 213.36 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20917"
+			(at 213.36 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c966ab29-5c0c-4c57-8fa5-90e94e4c1838")
+		)
+		(pin "3"
+			(uuid "7678b7b2-02ed-464d-8b66-1b28588ec3da")
+		)
+		(pin "2"
+			(uuid "7fd22f8f-918f-475b-b772-3a69755fab38")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "Q5")
 					(unit 1)
 				)
 			)
@@ -16607,6 +17324,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 30.48 262.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e66ab4e-5120-4102-a334-7fd713dd4ea8")
+		(property "Reference" "R24"
+			(at 33.02 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 33.02 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 31.496 263.144 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 30.48 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 30.48 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f87c25e2-dd45-426b-a27b-ac5657390e9b")
+		)
+		(pin "1"
+			(uuid "9545e5d1-dee2-4c17-a059-86ff70028e30")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 119.38 77.47 90)
 		(unit 1)
@@ -16877,6 +17687,84 @@
 			(project "HaptiCare design"
 				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.9 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1f9c0b3-9455-44bb-982e-414e95ab93fe")
+		(property "Reference" "#PWR059"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3dd39df-9623-4c1a-9760-6be6b883b3c9")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -19702,6 +20590,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 30.48 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e1dbd073-6045-4770-b868-a76653928721")
+		(property "Reference" "R25"
+			(at 33.02 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 33.02 271.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 31.496 270.764 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 30.48 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 30.48 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f4546c96-3edb-41e7-a607-feebfbfadee8")
+		)
+		(pin "1"
+			(uuid "a6fc3bb5-4e14-41a2-b24d-52f728402855")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 154.94 196.85 0)
 		(unit 1)
@@ -19930,6 +20911,99 @@
 			(project "HaptiCare design"
 				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 204.47 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e738c1bf-ca01-404e-9d9f-bb34332af679")
+		(property "Reference" "R23"
+			(at 207.01 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 207.01 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 205.486 90.424 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 204.47 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 204.47 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "200833db-9bd1-4bec-8e86-166999721e35")
+		)
+		(pin "1"
+			(uuid "9cb80c77-e627-4e48-a68d-c245f5673fe0")
+		)
+		(instances
+			(project "HaptiCare design"
+				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -21311,1087 +22385,6 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:AO3400A")
-		(at 213.36 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "677eceea-cda8-4f41-8b8d-b9cc0cd89d40")
-		(property "Reference" "Q5"
-			(at 219.71 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AO3400A"
-			(at 219.71 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 218.44 88.265 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 218.44 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
-			(at 213.36 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C20917"
-			(at 213.36 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c966ab29-5c0c-4c57-8fa5-90e94e4c1838")
-		)
-		(pin "3"
-			(uuid "7678b7b2-02ed-464d-8b66-1b28588ec3da")
-		)
-		(pin "2"
-			(uuid "7fd22f8f-918f-475b-b772-3a69755fab38")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "Q5")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "Device:R_US")
-		(at 198.12 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4dfb83da-e8e9-4bfc-a5e1-52e396b03730")
-		(property "Reference" "R22"
-			(at 198.12 80.01 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 198.12 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 198.374 85.344 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 198.12 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17408"
-			(at 198.12 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2c1ced52-bd5c-4f77-a71c-cefde61761cc")
-		)
-		(pin "2"
-			(uuid "4f757d9a-d748-4f09-ab11-2c30b84a7181")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "Device:R_US")
-		(at 204.47 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e738c1bf-ca01-404e-9d9f-bb34332af679")
-		(property "Reference" "R23"
-			(at 207.01 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 207.01 91.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 205.486 90.424 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 204.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17414"
-			(at 204.47 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "200833db-9bd1-4bec-8e86-166999721e35")
-		)
-		(pin "1"
-			(uuid "9cb80c77-e627-4e48-a68d-c245f5673fe0")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "power:GND")
-		(at 204.47 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "24d2aa5b-12d2-49bb-aaf8-2ff051daa042")
-		(property "Reference" "#PWR058"
-			(at 204.47 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fdc3107d-967b-477a-b243-c266bff2498b")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "power:GND")
-		(at 215.9 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a1f9c0b3-9455-44bb-982e-414e95ab93fe")
-		(property "Reference" "#PWR059"
-			(at 215.9 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 215.9 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.9 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e3dd39df-9623-4c1a-9760-6be6b883b3c9")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "power:+5V")
-		(at 30.48 259.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "11032dc1-0492-4fa0-a5be-3ce16487ce68")
-		(property "Reference" "#PWR060"
-			(at 30.48 262.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAT"
-			(at 30.48 254 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 30.48 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 30.48 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d933e17-5f13-4abf-8c44-b114ce56f7e1")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "Device:R_US")
-		(at 30.48 262.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9e66ab4e-5120-4102-a334-7fd713dd4ea8")
-		(property "Reference" "R24"
-			(at 33.02 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 33.02 264.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 31.496 263.144 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 262.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 30.48 262.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C149504"
-			(at 30.48 262.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f87c25e2-dd45-426b-a27b-ac5657390e9b")
-		)
-		(pin "1"
-			(uuid "9545e5d1-dee2-4c17-a059-86ff70028e30")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "Device:R_US")
-		(at 30.48 270.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e1dbd073-6045-4770-b868-a76653928721")
-		(property "Reference" "R25"
-			(at 33.02 269.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 33.02 271.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 31.496 270.764 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 30.48 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C149504"
-			(at 30.48 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f4546c96-3edb-41e7-a607-feebfbfadee8")
-		)
-		(pin "1"
-			(uuid "a6fc3bb5-4e14-41a2-b24d-52f728402855")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "Device:C")
-		(at 38.1 270.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "49c55f92-ef92-497a-b0b6-6d281230b4d8")
-		(property "Reference" "C21"
-			(at 41.91 269.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 41.91 271.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 39.0652 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 38.1 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C49678"
-			(at 38.1 270.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e4450a79-1782-470a-9af2-8f1ee60ef2c2")
-		)
-		(pin "1"
-			(uuid "18a3cef6-9aca-44de-a4b3-f5e154d72349")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "C21")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "power:GND")
-		(at 30.48 274.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "20647b31-316c-47e4-9563-eae2d3fc4d47")
-		(property "Reference" "#PWR061"
-			(at 30.48 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 30.48 279.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 30.48 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 30.48 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fb873575-f9c4-4355-bfe4-2c2aa6271159")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-		)
-	)	(symbol
-		(lib_id "power:GND")
-		(at 38.1 274.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "58b289e9-955d-4f89-8bc1-7e61e7bccf1a")
-		(property "Reference" "#PWR062"
-			(at 38.1 280.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 38.1 279.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec1e6bea-c5e4-4cf6-9c5b-8aa5a0e1064a")
-		)
-		(instances
-			(project "HaptiCare design"
-				(path "/31612522-bfc9-45d2-bcdf-3b5cbfa0530a"
-					(reference "#PWR062")
-					(unit 1)
-				)
-			)
-		)
-	)	(wire
-		(pts
-			(xy 201.93 86.36) (xy 204.47 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "625b3a4c-c5b8-454a-8bf3-3d7402fc20e0")
-	)
-	(wire
-		(pts
-			(xy 204.47 86.36) (xy 208.28 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66d4e3d1-d3b7-4bf3-9042-07f43e9bb184")
-	)
-	(junction
-		(at 204.47 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c1feb17-e220-4cee-b9a2-3e9662744adb")
-	)
-	(label "KEY_BTN"
-		(at 215.9 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "973b4fe0-981c-4d3e-8f91-77f67d7b7614")
-	)
-	(label "KEY_BTN"
-		(at 119.38 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1a9575e8-b852-43d6-a9c5-e4cd29b689d7")
-	)
-	(label "KEEPALIVE"
-		(at 194.31 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b71e0f36-9ec8-4c1c-9e7c-705a575f2acc")
-	)
-	(text "Keep-alive: IO5 -> KEY"
-		(exclude_from_sim no)
-		(at 193.04 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1a46257b-2689-40cc-88ad-0fe9a0964d81")
-	)
-	(wire
-		(pts
-			(xy 30.48 266.7) (xy 38.1 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4d12b95-33fa-435b-9957-8d275b4dd418")
-	)
-	(wire
-		(pts
-			(xy 38.1 266.7) (xy 45.72 266.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82f41ec4-f2c0-45c7-a452-ccf95799f9c8")
-	)
-	(junction
-		(at 30.48 266.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01e39d70-804d-44b7-b48b-dd5e082ac0ed")
-	)
-	(junction
-		(at 38.1 266.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23d5cd66-0876-4c89-96c9-c8e7bede0f38")
-	)
-	(label "BAT_SENSE"
-		(at 45.72 266.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "05c2a30a-f40a-4675-ae8f-b76a1e12dd6b")
-	)
-	(label "BAT_SENSE"
-		(at 86.36 232.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dbb2a843-0157-425e-aa6b-1b52ed04f9fd")
-	)
-	(label "KEEPALIVE"
-		(at 86.36 234.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e26a84d4-2ee1-4abb-8f27-193007903943")
-	)
-	(text "BAT sense: BAT/2 -> IO4"
-		(exclude_from_sim no)
-		(at 20.32 254 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3fdec38d-6077-4052-b45c-d67c1bbecea2")
 	)
 	(sheet_instances
 		(path "/"

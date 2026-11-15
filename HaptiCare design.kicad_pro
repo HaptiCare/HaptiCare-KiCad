@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 0.1,
+          "width": 0.1
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -76,7 +76,48 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "hole_clearance|105755000|117270000|2bcdc179-11af-4692-8e12-8dd21a22f872|657b97fc-0074-40d0-90be-a10663d8b7aa",
+          ""
+        ],
+        [
+          "hole_clearance|105755000|117270000|44cc22e4-2bd4-492b-9370-bc582caa2b2e|657b97fc-0074-40d0-90be-a10663d8b7aa",
+          ""
+        ],
+        [
+          "hole_clearance|105755000|117770000|81b93979-3bf1-4432-b072-93542856a03b|657b97fc-0074-40d0-90be-a10663d8b7aa",
+          ""
+        ],
+        [
+          "hole_clearance|105755000|117770000|dcb389e7-23df-422f-9a34-218da4a6280a|657b97fc-0074-40d0-90be-a10663d8b7aa",
+          ""
+        ],
+        [
+          "hole_clearance|105755000|122870000|567cc464-38b1-4701-9179-10883a9898c3|42839f05-7487-4369-af33-ce6aea1b291f",
+          ""
+        ],
+        [
+          "hole_clearance|105755000|122870000|92eebc8b-81d7-47e9-81c5-19a0f052e07f|42839f05-7487-4369-af33-ce6aea1b291f",
+          ""
+        ],
+        [
+          "hole_clearance|105755000|123370000|7bf29178-b0b7-48e8-8039-0618fd89c5e7|42839f05-7487-4369-af33-ce6aea1b291f",
+          ""
+        ],
+        [
+          "hole_clearance|105755000|123370000|d4b20faa-e119-4504-9fc0-f60cc37d198a|42839f05-7487-4369-af33-ce6aea1b291f",
+          ""
+        ],
+        [
+          "hole_clearance|127490440|103731873|2392c3ba-7a29-4c3b-8996-af1b30840a30|636692b8-4fb8-476e-a99e-c8d6bad220d3",
+          ""
+        ],
+        [
+          "hole_clearance|130890440|148092873|e3152231-7382-4346-a5d3-9af0acffe9f0|bf1512dd-f5a7-4631-ab25-de8ba179ea5d",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -147,19 +188,19 @@
       "rules": {
         "max_error": 0.005,
         "min_clearance": 0.127,
-        "min_connection": 0.0889,
-        "min_copper_edge_clearance": 0.5,
+        "min_connection": 0.127,
+        "min_copper_edge_clearance": 0.45,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.3,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.0,
         "min_microvia_drill": 0.0,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.15,
-        "min_text_height": 0.8,
+        "min_text_height": 1.0,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
-        "min_track_width": 0.0889,
+        "min_track_width": 0.127,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.0,
@@ -543,6 +584,28 @@
         "via_diameter": 0.6858,
         "via_drill": 0.3302,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "name": "Power ",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 0.889,
+        "via_drill": 0.381
+      },
+      {
+        "clearance": 0.15,
+        "name": "Power - 3v3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": "",
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302
       }
     ],
     "meta": {
@@ -550,7 +613,28 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power ",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power ",
+        "pattern": "BAT"
+      },
+      {
+        "netclass": "Power ",
+        "pattern": "*+Vbus*"
+      },
+      {
+        "netclass": "Power - 3v3",
+        "pattern": "*3.3V*"
+      },
+      {
+        "netclass": "Power - 3v3",
+        "pattern": "GND"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
